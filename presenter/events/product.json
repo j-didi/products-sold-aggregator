@@ -1,0 +1,24 @@
+{
+  "resource": "/products",
+  "path": "/products",
+  "httpMethod": "GET",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "queryStringParameters": {
+    "date": "20251221",
+    "product_id": "550e8400-e29b-41d4-a716-446655440009"
+  },
+  "pathParameters": {
+    "proxy": "single-day"
+  },
+  "stageVariables": null,
+  "requestContext": {
+    "resourceId": "123456",
+    "resourcePath": "/products",
+    "httpMethod": "GET",
+    "stage": "prod"
+  },
+  "body": null,
+  "isBase64Encoded": false
+}

@@ -1,0 +1,25 @@
+{
+  "resource": "/products/ranked-by-quantity",
+  "path": "/products/ranked-by-quantity",
+  "httpMethod": "GET",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "queryStringParameters": {
+    "date": "20251221",
+    "limit": "5",
+    "ascending": "false"
+  },
+  "pathParameters": {
+    "proxy": "/products/ranked-by-quantity"
+  },
+  "stageVariables": null,
+  "requestContext": {
+    "resourceId": "123456",
+    "resourcePath": "/products/ranked-by-quantity",
+    "httpMethod": "GET",
+    "stage": "prod"
+  },
+  "body": null,
+  "isBase64Encoded": false
+}

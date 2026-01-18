@@ -1,0 +1,14 @@
+{
+  "path": "/products/history-order-by-date",
+  "httpMethod": "GET",
+  "queryStringParameters": {
+    "product_id": "550e8400-e29b-41d4-a716-446655440008",
+    "limit": "10",
+    "ascending": "true"
+  },
+  "pathParameters": {
+    "proxy": "/products/history-order-by-date"
+  },
+  "requestContext": { "httpMethod": "GET", "stage": "prod" },
+  "isBase64Encoded": false
+}

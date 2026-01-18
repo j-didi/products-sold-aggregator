@@ -1,0 +1,11 @@
+Resources:
+  Function:
+    Type: AWS::Serverless::Function
+    Properties:
+      Timeout: 300
+      MemorySize: 128
+      Handler: br.com.didi.ProductsSoldHandler
+      CodeUri: C:\Users\Didi\Projects\products-sold-aggregator\presenter
+      Runtime: java17
+      Architectures:
+        - x86_64
